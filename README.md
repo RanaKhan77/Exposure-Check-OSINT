@@ -105,7 +105,7 @@ Bluesky (AT Protocol) · Hacker News · Keybase linked-identity proofs · GitHub
 **Email intelligence (8):** Mailcheck · Gravatar · Disify · Kickbox Open · FachaTemp ·
 Presend · disposable-domain blocklist · GitHub public search
 
-**Phone & IP (6):** PhoneValidity (E.164) · Shodan InternetDB · ipapi.is · VPNDetection · Bot-CIDR crawler
+**Phone & IP (7):** PhoneValidity (E.164) · Shodan InternetDB · ipapi.is · VPNDetection · IP2Location.io · Bot-CIDR crawler
 attribution · DNS blocklist reputation (Spamhaus ZEN, SpamCop, Barracuda — pure DNS, honest
 degradation when a zone refuses your resolver)
 

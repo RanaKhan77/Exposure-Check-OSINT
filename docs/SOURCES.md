@@ -33,6 +33,7 @@ if a source is down, its card shows `unavailable` and the check continues (per-s
 | 24 | Keybase | profile | username | `keybase.io/_/api/1.0/user/lookup.json` (keyless) | Identity-graph pivot: verified public proofs linking the username to Twitter/GitHub/Reddit/HackerNews/DNS domains and PGP keys — 3+ verified links score medium |
 | 25 | GitHub Commit Author Emails | profile | username | `api.github.com/search/commits` `author:{username}` (keyless) | Which real email addresses the account authored public commits with (masked, e.g. `t***s@…`) — probable tier, git author fields are spoofable; noreply-only accounts report good hygiene |
 | 26 | VPNDetection | reputation | ip | `api.vpndetection.io/{ip}` (keyless, no daily cap: [terms](https://vpndetection.io/terms#no-key), [privacy](https://vpndetection.io/privacy)) | VPN, Tor and privacy-relay (iCloud Private Relay) classification, plus ASN, its hosting type and country |
+| 27 | IP2Location.io | infra | ip | `api.ip2location.io/?ip={ip}` (keyless up to 1,000 lookups a day: [pricing](https://www.ip2location.io/pricing), [terms](https://www.ip2location.io/terms-of-service)) | Country, region and city, ASN and AS name, plus a basic proxy flag |
 
 ## Display images
 
