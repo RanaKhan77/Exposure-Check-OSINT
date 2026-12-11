@@ -198,7 +198,7 @@ pass the contract tests (`vendor/bin/phpunit`).
 
 | Repo | What it does |
 |------|--------------|
-| [Website-Vulnerability-Scanner](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) | The self-hosted domain/website vulnerability scanner (the natural next step after you check yourself) — vulnerability scanning (218 modules); the commercial build at 2mny.com runs 328 |
+| [Website-Vulnerability-Scanner](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) | The self-hosted domain/website vulnerability scanner (the natural next step after you check yourself) — vulnerability scanning (218 modules); the commercial build at 2mny.com runs 328 modules |
 | [awesome-cyber-security-heaven](https://github.com/RanaKhan77/awesome-cyber-security-heaven) | One of the largest curated maps of the best free security tools — hand-picked and license-verified |
 | [2mny.com](https://2mny.com) | The hosted commercial platform both CAs are extracted from |
 
